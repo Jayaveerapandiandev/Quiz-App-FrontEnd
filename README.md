@@ -1,22 +1,3 @@
-## 🚀 Frontend Tech Stack  
-
-<p align="left">
-  <!-- React -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  
-  <!-- Material UI -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="40" height="40" alt="Material UI"/>
-  
-  <!-- JavaScript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  
-  <!-- CSS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  
-  <!-- HTML -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-</p>
-
 # 📝 Quiz Application Frontend  
 
 This is the **frontend** for a full-stack Quiz Application, built with **React**, **JavaScript**, **Material-UI**, and **React Router DOM**. It connects to a backend API via **Axios** for fetching questions, submitting answers, and tracking results.  
