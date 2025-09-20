@@ -1,24 +1,26 @@
-import logo from './logo.svg';
+import Quiz from './components/Quiz';
+import Result from './components/Result';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './App.css';
+import Login from './components/Login';
+import { ContextProvider } from './hooks/useStateContext';
+import Layout from './components/Layout';
+import Answer from './components/Answer';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ContextProvider>   {/* ✅ wrap everything here */}
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Login />} />
+          <Route path="/" element={<Layout />} >
+          <Route path="/quiz" element={<Quiz />} />
+          <Route path="/result" element={<Result />} />
+           <Route path="/answer" element={<Answer />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </ContextProvider>
   );
 }
 

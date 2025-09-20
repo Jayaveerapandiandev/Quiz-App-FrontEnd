@@ -36,3 +36,69 @@
     transform: rotate(360deg);
   }
 }
+
+/* App.css */
+
+/* Body with black background and relative positioning for shapes */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #000; /* black */
+  font-family: 'Roboto', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glassmorphism Card */
+.card-glass {
+  min-height: 400px;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(30, 30, 30, 0.85); /* semi-transparent dark */
+  backdrop-filter: blur(10px);         /* frosted glass effect */
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f0f0f0;
+  z-index: 1; /* above decorative elements */
+  position: relative;
+}
+
+/* Buttons */
+.card-glass button {
+  color: #fff;
+}
+
+/* Floating Decorative Shapes */
+.shape1, .shape2, .shape3 {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03); /* subtle white glow */
+  z-index: 0;
+  animation: float 12s ease-in-out infinite;
+}
+
+.shape1 { width: 300px; height: 300px; top: 10%; left: 5%; }
+.shape2 { width: 400px; height: 400px; bottom: 5%; right: 10%; }
+.shape3 { width: 250px; height: 250px; top: 50%; right: 20%; }
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Alert positioning */
+.alert-container {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+}
+
+
